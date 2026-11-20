@@ -1,0 +1,29 @@
+[
+  {
+    "word": "Knowledge",
+    "phonetic": "नॉलेज",
+    "category": "Silent letters",
+    "difficulty": "Intermediate",
+    "spellingRule": "Silent K",
+    "ruleExplanation": "K is silent in the initial KN combination.",
+    "customHint": "The word begins with kn."
+  },
+  {
+    "word": "Discretion",
+    "phonetic": "डिस्क्रेशन",
+    "category": "Vocabulary",
+    "difficulty": "Advanced",
+    "spellingRule": "",
+    "ruleExplanation": "",
+    "customHint": "cre"
+  },
+  {
+    "word": "Accommodation",
+    "phonetic": "अकॉमोडेशन",
+    "category": "Double consonants",
+    "difficulty": "Advanced",
+    "spellingRule": "Double C and double M",
+    "ruleExplanation": "The word is conventionally spelled with CC and MM.",
+    "customHint": "It contains cco and mm."
+  }
+]
