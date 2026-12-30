@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17324d">
+  <title>English Spelling Practice</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">PERSONAL LEARNING TOOL</p>
+      <h1>English Spelling Practice</h1>
+      <p class="subtitle">Practise English spellings through Marathi phonetic prompts.</p>
+    </div>
+    <div class="top-actions">
+      <button class="button button-light" id="downloadDatabaseBtn" type="button">Download database (.xls)</button>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Main navigation">
+    <button class="tab active" data-view="practiceView">Practice</button>
+    <button class="tab" data-view="masteredView">Mastered words</button>
+  </nav>
+
+  <main class="container">
+    <section id="practiceView" class="view active">
+      <div class="section-heading">
+        <div><p class="eyebrow">SPELLING SESSION</p><h2>Practise one word at a time</h2></div>
+        <div class="session-controls">
+          <label class="select-label">Practice set
+            <select id="practiceFilter">
+              <option value="all">All words</option>
+              <option value="mistakes">Previously missed this session</option>
+            </select>
+          </label>
+          <button class="button button-secondary" id="newSessionBtn">New session</button>
+        </div>
+      </div>
+
+      <article class="practice-card">
+        <div class="card-topline"><span id="questionNumber">Ready</span></div>
+        <p class="prompt-label">Type the English spelling for:</p>
+        <div id="phoneticPrompt" class="phonetic" lang="mr">नमस्कार</div>
+        <p id="promptHelp" class="prompt-help">Enter the English spelling shown by the pronunciation above.</p>
+        <form id="answerForm" autocomplete="off">
+          <label class="sr-only" for="answerInput">English spelling</label>
+          <input id="answerInput" class="answer-input" type="text" spellcheck="false" autocapitalize="none" placeholder="Type the English spelling here" disabled>
+          <div class="button-row">
+            <button class="button button-primary" id="submitBtn" type="submit" disabled>Submit answer</button>
+            <button class="button button-secondary" id="hintBtn" type="button" disabled>Show hint</button>
+            <button class="button button-quiet" id="skipBtn" type="button" disabled>Skip</button>
+            <button class="button button-quiet" id="nextBtn" type="button" disabled>Next word</button>
+          </div>
+        </form>
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+        <div id="hintPanel" class="hint-panel" hidden></div>
+        <div class="card-footer">
+          <span>Hints are available only when a word has a hint.</span>
+          <button id="showAnswerBtn" class="text-button" type="button" disabled>Show answer</button>
+        </div>
+      </article>
+      <p class="privacy-note">Practice results are temporary. They reset when you reload or close this page.</p>
+    </section>
+
+    <section id="masteredView" class="view">
+      <div class="section-heading"><div><p class="eyebrow">SESSION PROGRESS</p><h2>Mastered words</h2><p class="muted">Words you spell correctly during this session appear here.</p></div></div>
+      <div class="toolbar"><input id="masteredSearch" type="search" placeholder="Search mastered words"></div>
+      <div class="table-wrap">
+        <table><thead><tr><th>English word</th><th>Marathi phonetic</th><th>Session result</th></tr></thead><tbody id="masteredTable"></tbody></table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer><span>English Spelling Practice</span><span>Read-only word database · Session-only progress</span></footer>
+  <script src="js/data.js"></script>
+  <script src="js/practice.js"></script>
+  <script src="js/library.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
